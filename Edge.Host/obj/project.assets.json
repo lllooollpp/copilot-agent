@@ -1,0 +1,189 @@
+{
+  "version": 3,
+  "targets": {
+    "net8.0": {
+      "AIDecisionDomain/1.0.0": {
+        "type": "project",
+        "framework": ".NETCoreApp,Version=v8.0",
+        "compile": {
+          "bin/placeholder/AIDecisionDomain.dll": {}
+        },
+        "runtime": {
+          "bin/placeholder/AIDecisionDomain.dll": {}
+        }
+      },
+      "DevExecutionDomain/1.0.0": {
+        "type": "project",
+        "framework": ".NETCoreApp,Version=v8.0",
+        "compile": {
+          "bin/placeholder/DevExecutionDomain.dll": {}
+        },
+        "runtime": {
+          "bin/placeholder/DevExecutionDomain.dll": {}
+        }
+      },
+      "IssueDomain/1.0.0": {
+        "type": "project",
+        "framework": ".NETCoreApp,Version=v8.0",
+        "compile": {
+          "bin/placeholder/IssueDomain.dll": {}
+        },
+        "runtime": {
+          "bin/placeholder/IssueDomain.dll": {}
+        }
+      },
+      "Observability.Infrastructure/1.0.0": {
+        "type": "project",
+        "framework": ".NETCoreApp,Version=v8.0",
+        "compile": {
+          "bin/placeholder/Observability.Infrastructure.dll": {}
+        },
+        "runtime": {
+          "bin/placeholder/Observability.Infrastructure.dll": {}
+        }
+      },
+      "RepoAdapter.Infrastructure/1.0.0": {
+        "type": "project",
+        "framework": ".NETCoreApp,Version=v8.0",
+        "compile": {
+          "bin/placeholder/RepoAdapter.Infrastructure.dll": {}
+        },
+        "runtime": {
+          "bin/placeholder/RepoAdapter.Infrastructure.dll": {}
+        }
+      },
+      "TestQualityDomain/1.0.0": {
+        "type": "project",
+        "framework": ".NETCoreApp,Version=v8.0",
+        "compile": {
+          "bin/placeholder/TestQualityDomain.dll": {}
+        },
+        "runtime": {
+          "bin/placeholder/TestQualityDomain.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "AIDecisionDomain/1.0.0": {
+      "type": "project",
+      "path": "../AIDecisionDomain/AIDecisionDomain.csproj",
+      "msbuildProject": "../AIDecisionDomain/AIDecisionDomain.csproj"
+    },
+    "DevExecutionDomain/1.0.0": {
+      "type": "project",
+      "path": "../DevExecutionDomain/DevExecutionDomain.csproj",
+      "msbuildProject": "../DevExecutionDomain/DevExecutionDomain.csproj"
+    },
+    "IssueDomain/1.0.0": {
+      "type": "project",
+      "path": "../IssueDomain/IssueDomain.csproj",
+      "msbuildProject": "../IssueDomain/IssueDomain.csproj"
+    },
+    "Observability.Infrastructure/1.0.0": {
+      "type": "project",
+      "path": "../Observability.Infrastructure/Observability.Infrastructure.csproj",
+      "msbuildProject": "../Observability.Infrastructure/Observability.Infrastructure.csproj"
+    },
+    "RepoAdapter.Infrastructure/1.0.0": {
+      "type": "project",
+      "path": "../RepoAdapter.Infrastructure/RepoAdapter.Infrastructure.csproj",
+      "msbuildProject": "../RepoAdapter.Infrastructure/RepoAdapter.Infrastructure.csproj"
+    },
+    "TestQualityDomain/1.0.0": {
+      "type": "project",
+      "path": "../TestQualityDomain/TestQualityDomain.csproj",
+      "msbuildProject": "../TestQualityDomain/TestQualityDomain.csproj"
+    }
+  },
+  "projectFileDependencyGroups": {
+    "net8.0": [
+      "AIDecisionDomain >= 1.0.0",
+      "DevExecutionDomain >= 1.0.0",
+      "IssueDomain >= 1.0.0",
+      "Observability.Infrastructure >= 1.0.0",
+      "RepoAdapter.Infrastructure >= 1.0.0",
+      "TestQualityDomain >= 1.0.0"
+    ]
+  },
+  "packageFolders": {
+    "/home/codespace/.nuget/packages/": {}
+  },
+  "project": {
+    "version": "1.0.0",
+    "restore": {
+      "projectUniqueName": "/workspaces/copilot-agent/Edge.Host/Edge.Host.csproj",
+      "projectName": "Edge.Host",
+      "projectPath": "/workspaces/copilot-agent/Edge.Host/Edge.Host.csproj",
+      "packagesPath": "/home/codespace/.nuget/packages/",
+      "outputPath": "/workspaces/copilot-agent/Edge.Host/obj/",
+      "projectStyle": "PackageReference",
+      "configFilePaths": [
+        "/home/codespace/.nuget/NuGet/NuGet.Config"
+      ],
+      "originalTargetFrameworks": [
+        "net8.0"
+      ],
+      "sources": {
+        "https://api.nuget.org/v3/index.json": {}
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "projectReferences": {
+            "/workspaces/copilot-agent/AIDecisionDomain/AIDecisionDomain.csproj": {
+              "projectPath": "/workspaces/copilot-agent/AIDecisionDomain/AIDecisionDomain.csproj"
+            },
+            "/workspaces/copilot-agent/DevExecutionDomain/DevExecutionDomain.csproj": {
+              "projectPath": "/workspaces/copilot-agent/DevExecutionDomain/DevExecutionDomain.csproj"
+            },
+            "/workspaces/copilot-agent/IssueDomain/IssueDomain.csproj": {
+              "projectPath": "/workspaces/copilot-agent/IssueDomain/IssueDomain.csproj"
+            },
+            "/workspaces/copilot-agent/Observability.Infrastructure/Observability.Infrastructure.csproj": {
+              "projectPath": "/workspaces/copilot-agent/Observability.Infrastructure/Observability.Infrastructure.csproj"
+            },
+            "/workspaces/copilot-agent/RepoAdapter.Infrastructure/RepoAdapter.Infrastructure.csproj": {
+              "projectPath": "/workspaces/copilot-agent/RepoAdapter.Infrastructure/RepoAdapter.Infrastructure.csproj"
+            },
+            "/workspaces/copilot-agent/TestQualityDomain/TestQualityDomain.csproj": {
+              "projectPath": "/workspaces/copilot-agent/TestQualityDomain/TestQualityDomain.csproj"
+            }
+          }
+        }
+      },
+      "warningProperties": {
+        "warnAsError": [
+          "NU1605"
+        ]
+      },
+      "restoreAuditProperties": {
+        "enableAudit": "true",
+        "auditLevel": "low",
+        "auditMode": "direct"
+      }
+    },
+    "frameworks": {
+      "net8.0": {
+        "targetAlias": "net8.0",
+        "imports": [
+          "net461",
+          "net462",
+          "net47",
+          "net471",
+          "net472",
+          "net48",
+          "net481"
+        ],
+        "assetTargetFallback": true,
+        "warn": true,
+        "frameworkReferences": {
+          "Microsoft.NETCore.App": {
+            "privateAssets": "all"
+          }
+        },
+        "runtimeIdentifierGraphPath": "/usr/share/dotnet/sdk/8.0.412/PortableRuntimeIdentifierGraph.json"
+      }
+    }
+  }
+}

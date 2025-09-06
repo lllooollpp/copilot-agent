@@ -1,0 +1,12 @@
+/workspaces/copilot-agent/AIDecisionDomain/obj/Debug/net8.0/AIDecisionDomain.GeneratedMSBuildEditorConfig.editorconfig
+/workspaces/copilot-agent/AIDecisionDomain/obj/Debug/net8.0/AIDecisionDomain.AssemblyInfoInputs.cache
+/workspaces/copilot-agent/AIDecisionDomain/obj/Debug/net8.0/AIDecisionDomain.AssemblyInfo.cs
+/workspaces/copilot-agent/AIDecisionDomain/obj/Debug/net8.0/AIDecisionDomain.csproj.CoreCompileInputs.cache
+/workspaces/copilot-agent/AIDecisionDomain/obj/Debug/net8.0/AIDecisionDomain.sourcelink.json
+/workspaces/copilot-agent/AIDecisionDomain/bin/Debug/net8.0/AIDecisionDomain.deps.json
+/workspaces/copilot-agent/AIDecisionDomain/bin/Debug/net8.0/AIDecisionDomain.dll
+/workspaces/copilot-agent/AIDecisionDomain/bin/Debug/net8.0/AIDecisionDomain.pdb
+/workspaces/copilot-agent/AIDecisionDomain/obj/Debug/net8.0/AIDecisionDomain.dll
+/workspaces/copilot-agent/AIDecisionDomain/obj/Debug/net8.0/refint/AIDecisionDomain.dll
+/workspaces/copilot-agent/AIDecisionDomain/obj/Debug/net8.0/AIDecisionDomain.pdb
+/workspaces/copilot-agent/AIDecisionDomain/obj/Debug/net8.0/ref/AIDecisionDomain.dll

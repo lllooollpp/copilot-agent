@@ -1,0 +1,109 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "Edge.Host/1.0.0": {
+        "dependencies": {
+          "AIDecisionDomain": "1.0.0",
+          "DevExecutionDomain": "1.0.0",
+          "IssueDomain": "1.0.0",
+          "Observability.Infrastructure": "1.0.0",
+          "RepoAdapter.Infrastructure": "1.0.0",
+          "TestQualityDomain": "1.0.0"
+        },
+        "runtime": {
+          "Edge.Host.dll": {}
+        }
+      },
+      "AIDecisionDomain/1.0.0": {
+        "runtime": {
+          "AIDecisionDomain.dll": {
+            "assemblyVersion": "1.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      },
+      "DevExecutionDomain/1.0.0": {
+        "runtime": {
+          "DevExecutionDomain.dll": {
+            "assemblyVersion": "1.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      },
+      "IssueDomain/1.0.0": {
+        "runtime": {
+          "IssueDomain.dll": {
+            "assemblyVersion": "1.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      },
+      "Observability.Infrastructure/1.0.0": {
+        "runtime": {
+          "Observability.Infrastructure.dll": {
+            "assemblyVersion": "1.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      },
+      "RepoAdapter.Infrastructure/1.0.0": {
+        "runtime": {
+          "RepoAdapter.Infrastructure.dll": {
+            "assemblyVersion": "1.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      },
+      "TestQualityDomain/1.0.0": {
+        "runtime": {
+          "TestQualityDomain.dll": {
+            "assemblyVersion": "1.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Edge.Host/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "AIDecisionDomain/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "DevExecutionDomain/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "IssueDomain/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Observability.Infrastructure/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "RepoAdapter.Infrastructure/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "TestQualityDomain/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

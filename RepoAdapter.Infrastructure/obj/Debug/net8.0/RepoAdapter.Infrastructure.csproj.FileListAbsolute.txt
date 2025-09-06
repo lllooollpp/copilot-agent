@@ -1,0 +1,12 @@
+/workspaces/copilot-agent/RepoAdapter.Infrastructure/obj/Debug/net8.0/RepoAdapter.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+/workspaces/copilot-agent/RepoAdapter.Infrastructure/obj/Debug/net8.0/RepoAdapter.Infrastructure.AssemblyInfoInputs.cache
+/workspaces/copilot-agent/RepoAdapter.Infrastructure/obj/Debug/net8.0/RepoAdapter.Infrastructure.AssemblyInfo.cs
+/workspaces/copilot-agent/RepoAdapter.Infrastructure/obj/Debug/net8.0/RepoAdapter.Infrastructure.csproj.CoreCompileInputs.cache
+/workspaces/copilot-agent/RepoAdapter.Infrastructure/obj/Debug/net8.0/RepoAdapter.Infrastructure.sourcelink.json
+/workspaces/copilot-agent/RepoAdapter.Infrastructure/bin/Debug/net8.0/RepoAdapter.Infrastructure.deps.json
+/workspaces/copilot-agent/RepoAdapter.Infrastructure/bin/Debug/net8.0/RepoAdapter.Infrastructure.dll
+/workspaces/copilot-agent/RepoAdapter.Infrastructure/bin/Debug/net8.0/RepoAdapter.Infrastructure.pdb
+/workspaces/copilot-agent/RepoAdapter.Infrastructure/obj/Debug/net8.0/RepoAdapter.Infrastructure.dll
+/workspaces/copilot-agent/RepoAdapter.Infrastructure/obj/Debug/net8.0/refint/RepoAdapter.Infrastructure.dll
+/workspaces/copilot-agent/RepoAdapter.Infrastructure/obj/Debug/net8.0/RepoAdapter.Infrastructure.pdb
+/workspaces/copilot-agent/RepoAdapter.Infrastructure/obj/Debug/net8.0/ref/RepoAdapter.Infrastructure.dll

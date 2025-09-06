@@ -1,0 +1,12 @@
+/workspaces/copilot-agent/TestQualityDomain/obj/Debug/net8.0/TestQualityDomain.GeneratedMSBuildEditorConfig.editorconfig
+/workspaces/copilot-agent/TestQualityDomain/obj/Debug/net8.0/TestQualityDomain.AssemblyInfoInputs.cache
+/workspaces/copilot-agent/TestQualityDomain/obj/Debug/net8.0/TestQualityDomain.AssemblyInfo.cs
+/workspaces/copilot-agent/TestQualityDomain/obj/Debug/net8.0/TestQualityDomain.csproj.CoreCompileInputs.cache
+/workspaces/copilot-agent/TestQualityDomain/obj/Debug/net8.0/TestQualityDomain.sourcelink.json
+/workspaces/copilot-agent/TestQualityDomain/bin/Debug/net8.0/TestQualityDomain.deps.json
+/workspaces/copilot-agent/TestQualityDomain/bin/Debug/net8.0/TestQualityDomain.dll
+/workspaces/copilot-agent/TestQualityDomain/bin/Debug/net8.0/TestQualityDomain.pdb
+/workspaces/copilot-agent/TestQualityDomain/obj/Debug/net8.0/TestQualityDomain.dll
+/workspaces/copilot-agent/TestQualityDomain/obj/Debug/net8.0/refint/TestQualityDomain.dll
+/workspaces/copilot-agent/TestQualityDomain/obj/Debug/net8.0/TestQualityDomain.pdb
+/workspaces/copilot-agent/TestQualityDomain/obj/Debug/net8.0/ref/TestQualityDomain.dll

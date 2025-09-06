@@ -1,0 +1,12 @@
+/workspaces/copilot-agent/Observability.Infrastructure/obj/Debug/net8.0/Observability.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+/workspaces/copilot-agent/Observability.Infrastructure/obj/Debug/net8.0/Observability.Infrastructure.AssemblyInfoInputs.cache
+/workspaces/copilot-agent/Observability.Infrastructure/obj/Debug/net8.0/Observability.Infrastructure.AssemblyInfo.cs
+/workspaces/copilot-agent/Observability.Infrastructure/obj/Debug/net8.0/Observability.Infrastructure.csproj.CoreCompileInputs.cache
+/workspaces/copilot-agent/Observability.Infrastructure/obj/Debug/net8.0/Observability.Infrastructure.sourcelink.json
+/workspaces/copilot-agent/Observability.Infrastructure/bin/Debug/net8.0/Observability.Infrastructure.deps.json
+/workspaces/copilot-agent/Observability.Infrastructure/bin/Debug/net8.0/Observability.Infrastructure.dll
+/workspaces/copilot-agent/Observability.Infrastructure/bin/Debug/net8.0/Observability.Infrastructure.pdb
+/workspaces/copilot-agent/Observability.Infrastructure/obj/Debug/net8.0/Observability.Infrastructure.dll
+/workspaces/copilot-agent/Observability.Infrastructure/obj/Debug/net8.0/refint/Observability.Infrastructure.dll
+/workspaces/copilot-agent/Observability.Infrastructure/obj/Debug/net8.0/Observability.Infrastructure.pdb
+/workspaces/copilot-agent/Observability.Infrastructure/obj/Debug/net8.0/ref/Observability.Infrastructure.dll

@@ -1,0 +1,16 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net8.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="../AIDecisionDomain/AIDecisionDomain.csproj" />
+    <ProjectReference Include="../IssueDomain/IssueDomain.csproj" />
+    <ProjectReference Include="../DevExecutionDomain/DevExecutionDomain.csproj" />
+    <ProjectReference Include="../RepoAdapter.Infrastructure/RepoAdapter.Infrastructure.csproj" />
+    <ProjectReference Include="../TestQualityDomain/TestQualityDomain.csproj" />
+    <ProjectReference Include="../Observability.Infrastructure/Observability.Infrastructure.csproj" />
+  </ItemGroup>
+</Project>

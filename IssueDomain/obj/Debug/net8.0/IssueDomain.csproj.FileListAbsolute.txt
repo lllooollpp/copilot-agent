@@ -1,0 +1,12 @@
+/workspaces/copilot-agent/IssueDomain/obj/Debug/net8.0/IssueDomain.GeneratedMSBuildEditorConfig.editorconfig
+/workspaces/copilot-agent/IssueDomain/obj/Debug/net8.0/IssueDomain.AssemblyInfoInputs.cache
+/workspaces/copilot-agent/IssueDomain/obj/Debug/net8.0/IssueDomain.AssemblyInfo.cs
+/workspaces/copilot-agent/IssueDomain/obj/Debug/net8.0/IssueDomain.csproj.CoreCompileInputs.cache
+/workspaces/copilot-agent/IssueDomain/obj/Debug/net8.0/IssueDomain.sourcelink.json
+/workspaces/copilot-agent/IssueDomain/bin/Debug/net8.0/IssueDomain.deps.json
+/workspaces/copilot-agent/IssueDomain/bin/Debug/net8.0/IssueDomain.dll
+/workspaces/copilot-agent/IssueDomain/bin/Debug/net8.0/IssueDomain.pdb
+/workspaces/copilot-agent/IssueDomain/obj/Debug/net8.0/IssueDomain.dll
+/workspaces/copilot-agent/IssueDomain/obj/Debug/net8.0/refint/IssueDomain.dll
+/workspaces/copilot-agent/IssueDomain/obj/Debug/net8.0/IssueDomain.pdb
+/workspaces/copilot-agent/IssueDomain/obj/Debug/net8.0/ref/IssueDomain.dll
